@@ -1,0 +1,3 @@
+# ky eshte airbag, do te aktivizohet ne raste emergjence (nese makines i reduktohet shpejtesia ne moment).
+# prsh: nese kalon nga 100km\n ne 0km ne me pak se 3sec, do te thote se ka bere crash...
+#@TODO implement the class and integrate it into the project

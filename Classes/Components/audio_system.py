@@ -1,0 +1,2 @@
+# makina do te kete nje mp3 player, ku shoferi do te kete mundesi te degjoje nje liste muzikore / te beje play/shuffle / te ndryshoje muziken / volumin etj..:
+# @TODO implement the class and integrate it into the project

@@ -1,0 +1,3 @@
+# ketu do jene dritat e shkurtra / gjata / emergjenses / sinjalet etj...
+# te cilat do ti komanoje shoferi nga dashboardi
+#@TODO implement the class and integrate it into the project
