@@ -23,6 +23,8 @@ A Python-based restaurant management application developed as a practical progra
 - other/
 
 
+
+
 ### DB Products Management
 
 A Python-based Product Management System designed to manage product data using CSV files. The project focuses on product management operations, file processing, data handling, and modular code organization.
@@ -59,3 +61,37 @@ A Python-based Product Management System designed to manage product data using C
     * safe_convert.py
 * main.py
 * pseudocode.md
+
+
+
+
+### Vehicle Factory
+
+A Python-based Vehicle Factory project designed to demonstrate object-oriented programming concepts through vehicle components, system classes, and testing.
+
+### Features
+
+* Modular class-based architecture
+* Vehicle component management
+* Brake and wheel systems
+* Object creation and interaction
+* Testing and simulation
+* Organized project structure
+
+### Technologies
+
+* Python
+* Object-Oriented Programming (OOP)
+* Classes and Objects
+* Unit Testing
+
+### Project Structure
+
+* Classes/
+    * BrakeClasses
+    * Components
+    * SystemClasses
+    * WheelClasses
+* Tests/
+* objects.py
+* stimulator.py
